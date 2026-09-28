@@ -1,0 +1,521 @@
+.home-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+body {
+  background: #f4f7ff;
+}
+
+
+.Home-title {
+  margin: 20px 0;
+  font-weight: 700;
+  font-size: 2.2em;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+.head-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.notification-btn,
+.chats-btn {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #e6e9f0;
+  border-radius: 50%;
+  background: #fff;
+  color: #202449;
+  cursor: pointer;
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease,
+    transform 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.notification-btn svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  margin-top: 7px;
+}
+
+.chats-btn svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  margin-top: 1px;
+}
+
+/* story style */
+.stories-container {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 8px 2px;
+  scroll-behavior: auto;
+  scrollbar-width: none;
+}
+
+.stories-container::-webkit-scrollbar {
+  display: none;
+}
+
+.stories-row {
+  position: relative;
+}
+
+.story-scroll-btn {
+  position: absolute;
+  top: 35px;
+  z-index: 2;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  color: #18233d;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #d7dff2;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgb(24 35 61 / 14%);
+  cursor: pointer;
+}
+
+.story-scroll-prev {
+  left: 8px;
+}
+
+.story-scroll-next {
+  right: 8px;
+}
+
+@media (max-width: 767px) {
+  .story-scroll-btn {
+    display: none;
+  }
+}
+
+.story-item {
+  display: flex;
+  flex: 0 0 68px;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 30px;
+}
+
+.story-pfp {
+  width: 64px;
+  height: 64px;
+  padding: 3px;
+  border: 2px solid #4665ef;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.pfp-name {
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+  color: #34364a;
+  font-size: 12px;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* posts style */
+
+.posts {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 24px;
+}
+
+.post-frame {
+  box-sizing: border-box;
+  width: min(100%, 400px);
+  margin: 0 auto;
+  
+  padding: 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgb(31 41 55 / 4%);
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.post-pfp {
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  padding: 2px;
+  border: 2px solid #685cf0;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.post-author {
+  flex: 1;
+  min-width: 0;
+}
+
+.post-name,
+.post-username {
+  margin: 0;
+}
+
+.post-name {
+  color: #25264f;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.post-username {
+  margin-top: 2px;
+  color: #8b96a8;
+  font-size: 12px;
+}
+
+.post-menu-btn {
+  width: 32px;
+  height: 32px;
+  border: 0;
+  background: transparent;
+  color: #64748b;
+  font-size: 23px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.post-text {
+  margin: 12px 0;
+  color: #292b50;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.image-post {
+  display: block;
+  width: 100%;
+  max-height: 300px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.post-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #e7ebf2;
+}
+
+.Like-btn,
+.comment-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #607b97;
+  cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+.Like-btn svg,
+.comment-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/*Nav bar mobile */
+
+
+.nav-bar {
+  position: fixed;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+
+  width: calc(100% - 40px);
+  max-width: 250px;
+  padding: 12px 20px;
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 999px;
+
+  background-color: rgba(230, 235, 245, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.nav-link-mobile {
+  text-decoration: none;
+  color: black;
+}
+
+
+
+.side-bar {
+  display: none;
+}
+
+
+
+.post-frame {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+
+
+@media (min-width: 768px) {
+
+  .nav-bar {
+    display: none;
+  }
+
+  .home-header,
+  .stories-row,
+  .posts {
+    width: calc(100% - 220px);
+    margin-left: 220px;
+  }
+
+  .Home-title {
+    text-align: center;
+  }
+
+  .home-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .notification-btn,
+  .chats-btn {
+    display: none;
+  }
+
+
+
+  .stories-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 16px;
+    overflow-x: auto;
+    padding: 8px 48px;
+    scrollbar-width: none;
+  }
+
+  .stories-container::-webkit-scrollbar {
+    display: none;
+  }
+
+.stories-container:active {
+  cursor: grabbing;
+}
+
+
+
+  .story-item {
+    flex-basis: 88px;
+    gap: 8px;
+  }
+
+  .story-pfp {
+    width: 100px;
+    height: 100px;
+  }
+
+  .pfp-name {
+    font-size: 14px;
+  }
+
+
+
+  .post-frame {
+    width: min(900px, calc(100% - 60px));
+    max-width: 900px;
+    margin: 0 auto 0 30px;
+  }
+
+
+
+  .side-bar {
+    display: inline-block;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 100;
+
+    width: 220px;
+    height: 100vh;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+      180deg,
+      #142f67,
+      #0b2454
+    );
+  }
+
+  .side-bar-logo {
+    width: 100%;
+    max-width: 100px;
+  }
+
+  .side-bar-para {
+    color: #d7dff2;
+    margin-left: 10px;
+    margin-top: 5px;
+  }
+
+  hr {
+    max-width: 220px;
+    margin-top: 20px;
+    background-color: rgba(215, 223, 242, 0.25);
+    border: none;
+    height: 1px;
+  }
+
+  .side-bar-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 15px;
+    margin-left: 10px;
+
+    color: #d7dff2;
+    font-weight: 700;
+    text-align: left;
+    text-decoration: none;
+    font-size: 1.1em;
+
+    padding: 10px;
+    max-width: 100px;
+  }
+
+  .side-bar-link:hover {
+    background-color: rgb(110, 163, 224);
+    border-radius: 20px;
+    cursor: pointer;
+    width: 100%;
+    max-width: 140px;
+  }
+
+
+
+  .theme-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin: 28px 16px 0;
+
+    color: #d7dff2;
+    font-weight: 700;
+  }
+
+  .toggle-btn {
+    width: 52px;
+    height: 28px;
+    padding: 3px;
+
+    border: 0;
+    border-radius: 999px;
+
+    background-color: #64748b;
+    cursor: pointer;
+
+    transition: background-color 0.25s ease;
+  }
+
+  .toggle-circle {
+    display: block;
+    width: 22px;
+    height: 22px;
+
+    border-radius: 50%;
+    background-color: #fff;
+
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.28);
+
+    transition: transform 0.25s ease;
+  }
+
+  .toggle-btn.on {
+    background-color: #75aef8;
+  }
+
+  .toggle-btn.on .toggle-circle {
+    transform: translateX(24px);
+  }
+
+  .toggle-btn:focus-visible {
+    outline: 3px solid #d7dff2;
+    outline-offset: 3px;
+  }
+}
+
+
