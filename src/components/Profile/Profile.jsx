@@ -25,10 +25,10 @@ posts.filter(post => post.name.includes("Mohamed Mokhtar"))
         <Link to="/" className="side-bar-link" ><i className="fa-solid fa-home"></i>Home</Link>
         <Link to="/search" className="side-bar-link"><i className="fa-solid fa-search"></i> Search</Link>
         <Link className="side-bar-link"><i className="fa-solid fa-video"></i> Reels</Link>
-        <Link className="side-bar-link" ><i className="fa-solid fa-message"></i> Chat</Link>
+        <Link to="/chats" className="side-bar-link" ><i className="fa-solid fa-message"></i> Chat</Link>
         <Link className="side-bar-link"><i className="fa-solid fa-bell"></i>Notifications</Link>
         <Link to="/tasks" className="side-bar-link"> <i className="fa-solid fa-tasks"></i> tasks</Link>
-        <Link to="/profile" className="side-bar-link"><i className="fa-solid fa-user"></i> Profile</Link>
+        <Link to="/profile" className="side-bar-link active"><i className="fa-solid fa-user"></i> Profile</Link>
          <Link className="side-bar-link"><i className="fa-solid fa-gear"></i>Settings</Link>
         <div className="theme-toggle">
             <span>Dark Mode</span>
@@ -111,24 +111,24 @@ posts.filter(post => post.name.includes("Mohamed Mokhtar"))
                 </>
             )
         })}
-                <nav className="nav-bar">
-          <Link to="/" className="nav-link-mobile">
+        <nav className="nav-bar" aria-label="Main navigation">
+          <Link to="/" className="nav-link-mobile" aria-label="Home">
             <i className="fa-solid fa-home"></i>
           </Link>
-          <Link to="/search"  className="nav-link-mobile">
+          <Link to="/search" className="nav-link-mobile" aria-label="Search">
             <i className="fa-solid fa-search"></i>
           </Link>
-          <Link className="nav-link-mobile">
+          <Link to="/" className="nav-link-mobile" aria-label="Reels">
             <i className="fa-solid fa-video"></i>
           </Link>
-          <Link to="/tasks" className="nav-link-mobile" >
+          <Link  className="nav-link-mobile" aria-label="Settings">
+            <i className="fa-solid fa-gear"></i>
+          </Link>
+          <Link to="/tasks" className="nav-link-mobile" aria-label="Tasks">
             <i className="fa-solid fa-tasks"></i>
           </Link>
-          <Link to="/profile" className="nav-link-mobile" >
+          <Link to="/profile" className="nav-link-mobile active" aria-label="Profile">
             <i className="fa-solid fa-user"></i>
-          </Link>
-          <Link className="nav-link-mobile" >
-            <i className="fa-solid fa-gear"></i>
           </Link>
         </nav>
         </>

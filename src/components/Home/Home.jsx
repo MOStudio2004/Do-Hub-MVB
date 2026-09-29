@@ -10,12 +10,12 @@ function Home() {
   return (
     <>
     <main className="Home">
-       <div className="side-bar">
+       <aside className="side-bar">
         <img className="side-bar-logo" src={doHubLogowhite}alt="logo" />
-        <Link to="/" className="side-bar-link" ><i className="fa-solid fa-home"></i>Home</Link>
+        <Link to="/" className="side-bar-link active" ><i className="fa-solid fa-home"></i>Home</Link>
         <Link to="/search" className="side-bar-link"><i className="fa-solid fa-search"></i> Search</Link>
         <Link className="side-bar-link"><i className="fa-solid fa-video"></i> Reels</Link>
-        <Link className="side-bar-link" ><i className="fa-solid fa-message"></i> Chat</Link>
+        <Link to="/chats" className="side-bar-link" ><i className="fa-solid fa-message"></i> Chat</Link>
         <Link className="side-bar-link"><i className="fa-solid fa-bell"></i>Notifications</Link>
         <Link to="/tasks" className="side-bar-link"> <i className="fa-solid fa-tasks"></i> tasks</Link>
         <Link to="/profile" className="side-bar-link"><i className="fa-solid fa-user"></i> Profile</Link>
@@ -32,7 +32,7 @@ function Home() {
                 <span className="toggle-circle"></span>
             </button>
         </div>
-       </div>
+       </aside>
       <header className="home-header">
         <h1 className="Home-title">DoHub</h1>
         <div className="head-container">
@@ -42,11 +42,11 @@ function Home() {
             </svg>
             <span className="notification-dot" aria-hidden="true" />
           </button>
-          <button className="chats-btn" aria-label="Chats">
+          <Link to="/chats" className="chats-btn" aria-label="Chats">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13" />
             </svg>
-          </button>
+          </Link>
         </div>
       </header>
       <div className="stories-row">
@@ -121,24 +121,24 @@ function Home() {
         ))}
       </div>
       <div className="Nav-bar-mobile">
-        <nav className="nav-bar">
-          <Link to="/" className="nav-link-mobile">
+        <nav className="nav-bar" aria-label="Main navigation">
+          <Link to="/" className="nav-link-mobile active" aria-label="Home">
             <i className="fa-solid fa-home"></i>
           </Link>
-          <Link to="/search"  className="nav-link-mobile">
+          <Link to="/search" className="nav-link-mobile" aria-label="Search">
             <i className="fa-solid fa-search"></i>
           </Link>
-          <Link className="nav-link-mobile">
+          <Link to="/" className="nav-link-mobile" aria-label="Reels">
             <i className="fa-solid fa-video"></i>
+          </Link>
+          <Link  className="nav-link-mobile" aria-label="Settings">
+            <i className="fa-solid fa-gear"></i>
           </Link>
           <Link to="/tasks" className="nav-link-mobile" >
             <i className="fa-solid fa-tasks"></i>
           </Link>
           <Link to="/profile" className="nav-link-mobile" >
             <i className="fa-solid fa-user"></i>
-          </Link>
-          <Link className="nav-link-mobile" >
-            <i className="fa-solid fa-gear"></i>
           </Link>
         </nav>
       </div>

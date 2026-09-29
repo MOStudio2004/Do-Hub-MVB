@@ -277,40 +277,6 @@ body {
   stroke-linejoin: round;
 }
 
-/*Nav bar mobile */
-
-
-.nav-bar {
-  position: fixed;
-  bottom: 16px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 1000;
-
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 30px;
-
-  width: calc(100% - 40px);
-  max-width: 300px;
-  padding: 12px 20px;
-
-  border: 1px solid rgba(255, 255, 255, 0.8);
-  border-radius: 999px;
-
-  background-color: rgba(230, 235, 245, 0.65);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-}
-
-.nav-link-mobile {
-  text-decoration: none;
-  color: black;
-}
-
-
-
 .side-bar {
   display: none;
 }
@@ -327,10 +293,6 @@ body {
 
 
 @media (min-width: 768px) {
-
-  .nav-bar {
-    display: none;
-  }
 
   .home-header,
   .stories-row,
@@ -517,5 +479,4 @@ body {
     outline-offset: 3px;
   }
 }
-
 
