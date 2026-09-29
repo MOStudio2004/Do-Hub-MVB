@@ -10,10 +10,10 @@ export const posts = [
   },
   {
     id: 2,
-    name: "Lucas James",
+    name: "Mohamed Mokhtar",
     time:"8h ago",
-    pfp:"https://plus.unsplash.com/premium_photo-1689977968861-9c91dbb16049?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8bWFufGVufDB8fDB8fHww",
-    username: "@Lucas_899",
+    pfp:"https://images.unsplash.com/photo-1564564321837-a57b7070ac4f?w=500&auto=format&fit=crop&q=80",
+    username: "@mo-mokhtar44",
     text: "Hey guys, this book is 10/10 👏✨. I highly recommend giving it a read.",
     image: "https://images.unsplash.com/photo-1579468118864-1b9ea3c0db4a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8anMlMjBib29rfGVufDB8fDB8fHww"
   },

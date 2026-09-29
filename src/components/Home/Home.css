@@ -293,7 +293,7 @@ body {
   gap: 30px;
 
   width: calc(100% - 40px);
-  max-width: 250px;
+  max-width: 300px;
   padding: 12px 20px;
 
   border: 1px solid rgba(255, 255, 255, 0.8);

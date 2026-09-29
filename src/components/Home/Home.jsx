@@ -18,7 +18,7 @@ function Home() {
         <Link className="side-bar-link" ><i className="fa-solid fa-message"></i> Chat</Link>
         <Link className="side-bar-link"><i className="fa-solid fa-bell"></i>Notifications</Link>
         <Link to="/tasks" className="side-bar-link"> <i className="fa-solid fa-tasks"></i> tasks</Link>
-        <Link className="side-bar-link"><i className="fa-solid fa-user"></i> Profile</Link>
+        <Link to="/profile" className="side-bar-link"><i className="fa-solid fa-user"></i> Profile</Link>
          <Link className="side-bar-link"><i className="fa-solid fa-gear"></i>Settings</Link>
         <div className="theme-toggle">
             <span>Dark Mode</span>
@@ -134,8 +134,11 @@ function Home() {
           <Link to="/tasks" className="nav-link-mobile" >
             <i className="fa-solid fa-tasks"></i>
           </Link>
-          <Link className="nav-link-mobile" >
+          <Link to="/profile" className="nav-link-mobile" >
             <i className="fa-solid fa-user"></i>
+          </Link>
+          <Link className="nav-link-mobile" >
+            <i className="fa-solid fa-gear"></i>
           </Link>
         </nav>
       </div>
