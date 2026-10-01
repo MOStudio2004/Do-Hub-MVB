@@ -400,31 +400,9 @@ body {
     height: 1px;
   }
 
-  .side-bar-link {
-    display: flex;
-    align-items: center;
-    gap: 10px;
 
-    margin-top: 15px;
-    margin-left: 10px;
 
-    color: #d7dff2;
-    font-weight: 700;
-    text-align: left;
-    text-decoration: none;
-    font-size: 1.1em;
 
-    padding: 10px;
-    max-width: 100px;
-  }
-
-  .side-bar-link:hover {
-    background-color: rgb(110, 163, 224);
-    border-radius: 20px;
-    cursor: pointer;
-    width: 100%;
-    max-width: 140px;
-  }
 
 
 

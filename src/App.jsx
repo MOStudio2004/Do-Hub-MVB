@@ -6,6 +6,8 @@ import { Routes, Route } from 'react-router'
 import Search from './components/Search/Searh'
 import Profile from './components/Profile/Profile'
 import Chats from './components/Chats/Chats'
+import Notifications from './components/Notifications/Notifications'
+import Settings from './components/Settings/Settings'
 function App() {
 return(
   <Routes>
@@ -14,6 +16,8 @@ return(
     <Route path="/Search" element={<Search />} />
     <Route path="/profile" element={<Profile />} />
     <Route path="/chats" element={<Chats />} />
+    <Route path="/notifications" element={<Notifications />} />
+    <Route path="/settings" element={<Settings />} />
   </Routes>
 )
 }

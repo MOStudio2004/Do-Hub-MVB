@@ -16,10 +16,10 @@ function Home() {
         <Link to="/search" className="side-bar-link"><i className="fa-solid fa-search"></i> Search</Link>
         <Link className="side-bar-link"><i className="fa-solid fa-video"></i> Reels</Link>
         <Link to="/chats" className="side-bar-link" ><i className="fa-solid fa-message"></i> Chat</Link>
-        <Link className="side-bar-link"><i className="fa-solid fa-bell"></i>Notifications</Link>
-        <Link to="/tasks" className="side-bar-link"> <i className="fa-solid fa-tasks"></i> tasks</Link>
+        <Link to="/notifications" className="side-bar-link "><i className="fa-solid fa-bell" /> Notifications</Link>
+        <Link to="/tasks" className="side-bar-link"> <i className="fa-solid fa-tasks"></i> Tasks</Link>
         <Link to="/profile" className="side-bar-link"><i className="fa-solid fa-user"></i> Profile</Link>
-         <Link className="side-bar-link"><i className="fa-solid fa-gear"></i>Settings</Link>
+         <Link to="/settings" className="side-bar-link"><i className="fa-solid fa-gear"></i>Settings</Link>
         <div className="theme-toggle">
             <span>Dark Mode</span>
             <button
@@ -36,12 +36,11 @@ function Home() {
       <header className="home-header">
         <h1 className="Home-title">DoHub</h1>
         <div className="head-container">
-          <button className="notification-btn" aria-label="Notifications">
+          <Link to="notifications" className="notification-btn" aria-label="Notifications">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4" />
             </svg>
-            <span className="notification-dot" aria-hidden="true" />
-          </button>
+          </Link>
           <Link to="/chats" className="chats-btn" aria-label="Chats">
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13" />
@@ -131,7 +130,7 @@ function Home() {
           <Link to="/" className="nav-link-mobile" aria-label="Reels">
             <i className="fa-solid fa-video"></i>
           </Link>
-          <Link  className="nav-link-mobile" aria-label="Settings">
+          <Link to="/settings"  className="nav-link-mobile" aria-label="Settings">
             <i className="fa-solid fa-gear"></i>
           </Link>
           <Link to="/tasks" className="nav-link-mobile" >

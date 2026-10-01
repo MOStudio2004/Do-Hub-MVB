@@ -1,0 +1,91 @@
+
+.settings-eyebrow{
+    margin-top: 20px;
+    margin-left: 10px;
+    margin-bottom: 4px;
+    font-size: 1.5em;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.settings-para{
+    margin-left: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(163, 161, 161);
+}
+
+
+
+.account-section{
+    background-color: #ffff;
+     width: 100%;
+     max-width: 350px;
+     display: flex;
+     flex-direction: column;
+     box-sizing: border-box;
+     height: auto;
+     margin-top: 30px;
+     border-radius: 20px;
+     margin-left: 20px;
+}
+
+.account-eyebrow{
+ margin-bottom: 20px;
+ margin-top: 13px;
+ font-size: 1.2em;
+ font-weight: 700;
+ margin-left: 10px;
+}
+
+.account-section-link{
+    text-decoration: none;
+    color: black;
+    display: flex;
+    align-items: center;
+    padding: 6px;
+    border-radius: 20px;
+}
+
+.account-section-link:hover {
+  background-color:  #78a0e2;
+  
+}
+
+.hr-settings {
+  border: none;
+  border-top: 1px solid black;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.info-ex{
+    display: block;
+    margin-left: 55px;
+    margin-bottom:30px;
+    color: rgb(163, 161, 161);
+}
+
+.icon {
+    margin-right: 10px;
+    width: 100%;
+    max-width: 30px;
+    height: 30px;
+    background-color: rgb(224, 224, 224);
+    border-radius: 50%;
+    padding: 5px;
+    margin-left: 20px;
+}
+
+@media (min-width: 768px) {
+    .settings-page {
+        min-height: 100vh;
+        margin-left: 220px;
+        box-sizing: border-box;
+    }
+
+    .account-section{
+     max-width: 500px;
+}
+}
+
+
+

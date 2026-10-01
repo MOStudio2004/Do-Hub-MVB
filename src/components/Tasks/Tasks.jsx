@@ -88,10 +88,10 @@ setEditingTaskId(null);
         <Link to="/search" className="side-bar-link"><i className="fa-solid fa-search"></i> Search</Link>
         <Link className="side-bar-link"><i className="fa-solid fa-video"></i> Reels</Link>
         <Link to="/chats" className="side-bar-link" ><i className="fa-solid fa-message"></i> Chat</Link>
-        <Link className="side-bar-link"><i className="fa-solid fa-bell"></i>Notifications</Link>
-        <Link to="/tasks" className="side-bar-link active"> <i className="fa-solid fa-tasks"></i> tasks</Link>
+        <Link to="/notifications" className="side-bar-link "><i className="fa-solid fa-bell" /> Notifications</Link>
+        <Link to="/tasks" className="side-bar-link active"> <i className="fa-solid fa-tasks"></i> Tasks</Link>
         <Link to="/profile" className="side-bar-link"><i className="fa-solid fa-user"></i> Profile</Link>
-         <Link className="side-bar-link"><i className="fa-solid fa-gear"></i>Settings</Link>
+         <Link to="/settings" className="side-bar-link"><i className="fa-solid fa-gear"></i>Settings</Link>
         <div className="theme-toggle">
             <span>Dark Mode</span>
             <button
@@ -208,7 +208,7 @@ setEditingTaskId(null);
           <Link to="/" className="nav-link-mobile" aria-label="Reels">
             <i className="fa-solid fa-video"></i>
           </Link>
-          <Link  className="nav-link-mobile" aria-label="Settings">
+          <Link to="/settings"  className="nav-link-mobile" aria-label="Settings">
             <i className="fa-solid fa-gear"></i>
           </Link>
           <Link to="/tasks" className="nav-link-mobile active" aria-label="Tasks">

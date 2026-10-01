@@ -16,14 +16,14 @@ function Chats() {
     <main className={`chats-page${isDarkMode ? " chats-dark" : ""}`}>
       <aside className="side-bar">
         <img className="side-bar-logo" src={doHubLogowhite} alt="Do Hub" />
-        <Link to="/" className="side-bar-link"><i className="fa-solid fa-home" />Home</Link>
+        <Link to="/" className="side-bar-link"><i className="fa-solid fa-home"/>Home</Link>
         <Link to="/search" className="side-bar-link"><i className="fa-solid fa-search" />Search</Link>
-        <Link to="/" className="side-bar-link"><i className="fa-solid fa-video" />Reels</Link>
-        <Link to="/chats" className="side-bar-link active"><i className="fa-solid fa-message" />Chat</Link>
-        <Link to="/" className="side-bar-link"><i className="fa-solid fa-bell" />Notifications</Link>
-        <Link to="/tasks" className="side-bar-link"><i className="fa-solid fa-tasks" />Tasks</Link>
-        <Link to="/profile" className="side-bar-link"><i className="fa-solid fa-user" />Profile</Link>
-        <Link to="/" className="side-bar-link"><i className="fa-solid fa-gear" />Settings</Link>
+        <Link to="/" className="side-bar-link"><i className="fa-solid fa-video"/>Reels</Link>
+        <Link to="/chats" className="side-bar-link active"><i className="fa-solid fa-message"/>Chat</Link>
+        <Link to="/notifications" className="side-bar-link "><i className="fa-solid fa-bell"/> Notifications</Link>
+        <Link to="/tasks" className="side-bar-link"><i className="fa-solid fa-tasks"/>Tasks</Link>
+        <Link to="/profile" className="side-bar-link"><i className="fa-solid fa-user"/>Profile</Link>
+        <Link to="/settings" className="side-bar-link"><i className="fa-solid fa-gear"/>Settings</Link>
         <div className="theme-toggle">
           <span>Dark Mode</span>
           <button
@@ -84,7 +84,7 @@ function Chats() {
           <Link to="/" className="nav-link-mobile" aria-label="Reels">
             <i className="fa-solid fa-video"></i>
           </Link>
-          <Link  className="nav-link-mobile" aria-label="Settings">
+          <Link to="/settings" className="nav-link-mobile" aria-label="Settings">
             <i className="fa-solid fa-gear"></i>
           </Link>
           <Link to="/tasks" className="nav-link-mobile" >
