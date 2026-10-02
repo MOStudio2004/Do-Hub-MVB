@@ -3,9 +3,10 @@ import { Link } from "react-router";
 import { chatData } from "./datachat";
 import doHubLogowhite from "../../assets/Do Hub White.png";
 import "./Chats.css";
-
+import { useContext } from "react";
+import { ThemeContext } from "../../context/ThemeContext";
 function Chats() {
-  const [isDarkMode, setIsDarkMode] = useState(false);
+const { isDarkMode, setIsDarkMode } = useContext(ThemeContext);
   const [searchQuery, setSearchQuery] = useState("");
 
   const filteredChats = chatData.filter((chat) =>
@@ -13,7 +14,8 @@ function Chats() {
   );
 
   return (
-    <main className={`chats-page${isDarkMode ? " chats-dark" : ""}`}>
+    
+    <main className="chat-page">
       <aside className="side-bar">
         <img className="side-bar-logo" src={doHubLogowhite} alt="Do Hub" />
         <Link to="/" className="side-bar-link"><i className="fa-solid fa-home"/>Home</Link>
@@ -24,18 +26,19 @@ function Chats() {
         <Link to="/tasks" className="side-bar-link"><i className="fa-solid fa-tasks"/>Tasks</Link>
         <Link to="/profile" className="side-bar-link"><i className="fa-solid fa-user"/>Profile</Link>
         <Link to="/settings" className="side-bar-link"><i className="fa-solid fa-gear"/>Settings</Link>
-        <div className="theme-toggle">
-          <span>Dark Mode</span>
-          <button
-            type="button"
-            className={`toggle-btn${isDarkMode ? " on" : ""}`}
-            onClick={() => setIsDarkMode((current) => !current)}
-            aria-label="Toggle dark mode"
-            aria-pressed={isDarkMode}
-          >
-            <span className="toggle-circle" />
-          </button>
-        </div>
+  <div className="theme-toggle">
+    <span>Dark Mode</span>
+
+    <button
+      type="button"
+      className={`toggle-btn ${isDarkMode ? "on" : ""}`}
+      onClick={() => setIsDarkMode(!isDarkMode)}
+      aria-label="Toggle dark mode"
+      aria-pressed={isDarkMode}
+    >
+      <span className="toggle-circle" />
+    </button>
+  </div>
       </aside>
 
       <section className="chats-content" aria-label="Chats">

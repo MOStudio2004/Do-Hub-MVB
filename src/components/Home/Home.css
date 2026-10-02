@@ -6,7 +6,7 @@
 }
 
 body {
-  background: #f4f7ff;
+  background: var(--app-bg);
 }
 
 
@@ -26,6 +26,7 @@ body {
     "Open Sans",
     "Helvetica Neue",
     sans-serif;
+    color: var(--text-primary);
 }
 
 .head-container {
@@ -146,7 +147,7 @@ body {
   width: 100%;
   margin: 0;
   overflow: hidden;
-  color: #34364a;
+  color: var(--text-secondary);
   font-size: 12px;
   text-align: center;
   text-overflow: ellipsis;
@@ -168,9 +169,9 @@ body {
   margin: 0 auto;
   
   padding: 14px;
-  border: 1px solid #e2e8f0;
+  border: 1px solid --border;
   border-radius: 18px;
-  background: #fff;
+  background: var(--post-backgroud);
   box-shadow: 0 4px 14px rgb(31 41 55 / 4%);
 }
 
@@ -201,7 +202,7 @@ body {
 }
 
 .post-name {
-  color: #25264f;
+  color: var(--text-secondary);
   font-size: 14px;
   font-weight: 700;
 }
@@ -225,7 +226,7 @@ body {
 
 .post-text {
   margin: 12px 0;
-  color: #292b50;
+  color: var(--text-secondary);
   font-family: Arial, Helvetica, sans-serif;
   font-size: 14px;
   line-height: 1.5;
@@ -374,11 +375,7 @@ body {
     height: 100vh;
     box-sizing: border-box;
 
-    background: linear-gradient(
-      180deg,
-      #142f67,
-      #0b2454
-    );
+
   }
 
   .side-bar-logo {

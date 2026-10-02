@@ -1,15 +1,16 @@
-﻿import { useState } from "react";
+﻿
 import { Link } from "react-router";
 import doHubLogowhite from "../../assets/Do Hub White.png";
 import "./Reels.css";
 import reels from './videos'
 
 import Reel from './Reel'
-
+import { useContext } from "react";
+import { ThemeContext } from "../../context/ThemeContext";
 
 function Reels () {
 
-  const [isDarkMode, setIsDarkMode] = useState(false);
+const { isDarkMode, setIsDarkMode } = useContext(ThemeContext);
 
     return(
         <>
@@ -23,18 +24,19 @@ function Reels () {
         <Link to="/tasks" className="side-bar-link"><i className="fa-solid fa-tasks"/>Tasks</Link>
         <Link to="/profile" className="side-bar-link"><i className="fa-solid fa-user"/>Profile</Link>
         <Link to="/settings" className="side-bar-link"><i className="fa-solid fa-gear"/>Settings</Link>
-        <div className="theme-toggle">
-          <span>Dark Mode</span>
-          <button
-            type="button"
-            className={`toggle-btn${isDarkMode ? " on" : ""}`}
-            onClick={() => setIsDarkMode((current) => !current)}
-            aria-label="Toggle dark mode"
-            aria-pressed={isDarkMode}
-          >
-            <span className="toggle-circle" />
-          </button>
-        </div>
+  <div className="theme-toggle">
+    <span>Dark Mode</span>
+
+    <button
+      type="button"
+      className={`toggle-btn ${isDarkMode ? "on" : ""}`}
+      onClick={() => setIsDarkMode(!isDarkMode)}
+      aria-label="Toggle dark mode"
+      aria-pressed={isDarkMode}
+    >
+      <span className="toggle-circle" />
+    </button>
+    </div>
       </aside>
 
 

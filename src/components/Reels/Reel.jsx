@@ -1,4 +1,4 @@
-import { useEffect, useRef , useState} from "react";
+import { useEffect, useRef} from "react";
 
 function Reel({ reel }) {
   const videoRef = useRef(null);
@@ -25,11 +25,8 @@ function Reel({ reel }) {
     return () => observer.disconnect();
   }, []);
 
-  const [mute, setMute] = useState(true);
+ 
 
-  function handleSound() {
-    setMute(current => !current);
-  }
   return (
     <div ref={reelRef} className="reel">
       <video
@@ -38,7 +35,7 @@ function Reel({ reel }) {
         src={reel.video}
         loop
         playsInline
-        muted={mute}
+        
       />
       <div className="reel-controls">
         <img className="reel-avatar" src={reel.avatar} alt="avatar" />
@@ -61,23 +58,11 @@ function Reel({ reel }) {
           ⋮
         </button>
 
-        <button onClick={handleSound} type="button" className="sound-btn">
-          <svg
-            viewBox="0 0 24 24"
-            width="24"
-            height="24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M11 5 6 9H3v6h3l5 4V5Z" />
-            <path d="M15.5 8.5a5 5 0 0 1 0 7" />
-            <path d="M19 5a10 10 0 0 1 0 14" />
-          </svg>
-        </button>
+
+      </div>
+      <div className="reel-info">
+       <h3 className="reel-owner">{reel.username}</h3>
+       <p className="caption-reel">{reel.captions}</p>
       </div>
     </div>
   );

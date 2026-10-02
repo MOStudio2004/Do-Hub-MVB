@@ -4,10 +4,11 @@ import { Link } from "react-router";
 import { useState } from "react";
 import './Profile.css'
 import {posts} from '../Home/Posts.js'
-
+import { useContext } from "react";
+import { ThemeContext } from "../../context/ThemeContext";
 function Profile () {
 
-const [isDarkMode, setIsDarkMode] = useState(false);
+const { isDarkMode, setIsDarkMode } = useContext(ThemeContext);
 const [filter, setFilter] = useState("posts");
 
 function filterButtons (value){

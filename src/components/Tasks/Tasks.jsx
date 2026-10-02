@@ -3,8 +3,10 @@ import "./Tasks.css";
 import doHubLogowhite from "../../assets/Do Hub White.png";
 import checkSound from "../../assets/check.mp3";
 import { Link } from "react-router";
+import { useContext } from "react";
+import { ThemeContext } from "../../context/ThemeContext";
 function Tasks(){
-const [isDarkMode, setIsDarkMode] = useState(false);
+const { isDarkMode, setIsDarkMode } = useContext(ThemeContext);
 const [task , setTask] = useState("");
 const [tasks, setTasks] = useState(() => {
   const savedTasks = localStorage.getItem("tasks");
@@ -92,18 +94,19 @@ setEditingTaskId(null);
         <Link to="/tasks" className="side-bar-link active"> <i className="fa-solid fa-tasks"></i> Tasks</Link>
         <Link to="/profile" className="side-bar-link"><i className="fa-solid fa-user"></i> Profile</Link>
          <Link to="/settings" className="side-bar-link"><i className="fa-solid fa-gear"></i>Settings</Link>
-        <div className="theme-toggle">
-            <span>Dark Mode</span>
-            <button
-                type="button"
-                className={`toggle-btn ${isDarkMode ? "on" : ""}`}
-                onClick={() => setIsDarkMode(!isDarkMode)}
-                aria-label="Toggle dark mode"
-                aria-pressed={isDarkMode}
-            >
-                <span className="toggle-circle"></span>
-            </button>
-        </div>
+  <div className="theme-toggle">
+    <span>Dark Mode</span>
+
+    <button
+      type="button"
+      className={`toggle-btn ${isDarkMode ? "on" : ""}`}
+      onClick={() => setIsDarkMode(!isDarkMode)}
+      aria-label="Toggle dark mode"
+      aria-pressed={isDarkMode}
+    >
+      <span className="toggle-circle" />
+    </button>
+  </div>
        </div>
     <h1  className="title">Hello, User</h1>
     <p className="subtitle">

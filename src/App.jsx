@@ -9,8 +9,15 @@ import Chats from './components/Chats/Chats'
 import Notifications from './components/Notifications/Notifications'
 import Settings from './components/Settings/Settings'
 import Reels from './components/Reels/Reels'
+import { useState , useEffect } from 'react'
+import { ThemeContext } from "./context/ThemeContext";
 function App() {
+  const [isDarkMode, setIsDarkMode] = useState(false);
+  useEffect(() => {
+  document.body.classList.toggle("dark", isDarkMode);
+}, [isDarkMode]);
 return(
+  <ThemeContext.Provider value={{ isDarkMode, setIsDarkMode }}>
   <Routes>
     <Route path="/" element={<Home />} />
     <Route path="/Tasks" element={<Tasks />} />
@@ -21,6 +28,7 @@ return(
     <Route path="/settings" element={<Settings />} />
     <Route path="/reels" element={<Reels />} />
   </Routes>
+  </ThemeContext.Provider>
 )
 }
 

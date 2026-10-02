@@ -10,19 +10,35 @@
 .settings-para{
     margin-left: 10px;
     font-family: Arial, Helvetica, sans-serif;
-    color: rgb(163, 161, 161);
+    color: var(--text-secondary);
 }
 
 
 
 .account-section{
-    background-color: #ffff;
+    background: var(--post-backgroud);
      width: 100%;
      max-width: 350px;
      display: flex;
      flex-direction: column;
      box-sizing: border-box;
      height: auto;
+     min-height: 100px;
+     margin-top: 30px;
+     border-radius: 20px;
+     margin-left: 20px;
+}
+
+
+.account-section-theme{
+    background: var(--post-backgroud);
+     width: 100%;
+     max-width: 350px;
+     display: flex;
+     flex-direction: column;
+     box-sizing: border-box;
+     height: auto;
+     min-height: 100px;
      margin-top: 30px;
      border-radius: 20px;
      margin-left: 20px;
@@ -38,7 +54,7 @@
 
 .account-section-link{
     text-decoration: none;
-    color: black;
+   color: var(--text-secondary);
     display: flex;
     align-items: center;
     padding: 6px;
@@ -47,6 +63,7 @@
 
 .account-section-link:hover {
   background-color:  #78a0e2;
+  color: black;
   
 }
 
@@ -61,7 +78,7 @@
     display: block;
     margin-left: 55px;
     margin-bottom:30px;
-    color: rgb(163, 161, 161);
+    color: var(--text-secondary);
 }
 
 .icon {
@@ -73,9 +90,70 @@
     border-radius: 50%;
     padding: 5px;
     margin-left: 20px;
+    color: black;
 }
 
+
+  .theme-toggle-settings {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin: 28px 16px 0;
+
+    color: #d7dff2;
+    font-weight: 700;
+  }
+
+  .toggle-btn-settings{
+    width: 52px;
+    height: 28px;
+    padding: 3px;
+
+    border: 0;
+    border-radius: 999px;
+
+    background-color: #64748b;
+    cursor: pointer;
+
+    transition: background-color 0.25s ease;
+  }
+
+
+  .dark-word-settings{
+    color: black;
+  }
+
+  .toggle-circle-settings {
+    display: block;
+    width: 22px;
+    height: 22px;
+
+    border-radius: 50%;
+    background-color: #fff;
+
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.28);
+
+    transition: transform 0.25s ease;
+  }
+
+  .toggle-btn-settings.on {
+    background-color: #75aef8;
+  }
+
+  .toggle-btn-settings.on .toggle-circle-settings {
+    transform: translateX(24px);
+  }
+
+  .toggle-btn:focus-visible {
+    outline: 3px solid #d7dff2;
+    outline-offset: 3px;
+  }
+
 @media (min-width: 768px) {
+    .account-section-theme{
+        display: none;
+    }
     .settings-page {
         min-height: 100vh;
         margin-left: 220px;

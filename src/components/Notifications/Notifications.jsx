@@ -1,8 +1,9 @@
-import { useState } from "react";
+
 import doHubLogowhite from "../../assets/Do Hub White.png";
 import { Link } from "react-router";
 import "./Notifications.css";
-
+import { useContext } from "react";
+import { ThemeContext } from "../../context/ThemeContext";
 const notifications = [
   { id: 1, icon: "fa-heart", title: "Mona Ahmed liked your post", time: "2 minutes ago", unread: true },
   { id: 2, icon: "fa-user-plus", title: "Omar Hassan started following you", time: "1 hour ago", unread: true },
@@ -10,7 +11,7 @@ const notifications = [
 ];
 
 function Notifications() {
-  const [isDarkMode, setIsDarkMode] = useState(false);
+const { isDarkMode, setIsDarkMode } = useContext(ThemeContext);
 
   return (
     <main className="notifications-page">
@@ -24,12 +25,19 @@ function Notifications() {
               <Link to="/tasks" className="side-bar-link"><i className="fa-solid fa-tasks" />Tasks</Link>
               <Link to="/profile" className="side-bar-link"><i className="fa-solid fa-user" />Profile</Link>
               <Link to="/settings" className="side-bar-link"><i className="fa-solid fa-gear"></i>Settings</Link>
-              <div className="theme-toggle">
-                <span>Dark Mode</span>
-                <button type="button" className={`toggle-btn ${isDarkMode ? "on" : ""}`} onClick={() => setIsDarkMode(!isDarkMode)} aria-label="Toggle dark mode" aria-pressed={isDarkMode}>
-                  <span className="toggle-circle" />
-                </button>
-              </div>
+  <div className="theme-toggle">
+    <span>Dark Mode</span>
+
+    <button
+      type="button"
+      className={`toggle-btn ${isDarkMode ? "on" : ""}`}
+      onClick={() => setIsDarkMode(!isDarkMode)}
+      aria-label="Toggle dark mode"
+      aria-pressed={isDarkMode}
+    >
+      <span className="toggle-circle" />
+    </button>
+  </div>
             </aside>
 
       <section className="notifications-content" aria-labelledby="notifications-title">

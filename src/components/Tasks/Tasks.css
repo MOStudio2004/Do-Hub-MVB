@@ -29,7 +29,7 @@ html{
 
 body{
     background-color: var(--body-color);
-    color: var(--text-color);
+    color: var(--text-secondary);
     min-height: 100vh;
 }
 
@@ -37,7 +37,7 @@ body{
 
 
 .title{
-    color: var(--text-color);
+    color: var(--text-secondary);
     text-align: left;
     margin-top: 30px;
     margin-left: 30px;
@@ -53,7 +53,7 @@ body{
     text-align: left;
     margin-bottom: 50px;
     margin-left: 30px;
-    color: var(--muted-text-color);
+    color: var(--text-secondary);
 }
 .progress-box{
     background-color: rgb(40, 106, 182);
@@ -96,14 +96,14 @@ color: #d7dff2;
 
 
 .to-do-list{
-    background-color: var(--card-color);
+    background: var(--post-backgroud);
     min-height: 500px;       
     width: 700px;
     max-width: 90%;         
     margin: 0 auto;         
     border-radius: 30px;    
     padding: 30px;           
-    border: 1px solid var(--border-color);
+    border: 1px solid var(--border);
     box-shadow: 0 16px 40px var(--shadow-color);
 }
 
@@ -116,8 +116,8 @@ color: #d7dff2;
 }
 
 #task-input{
-    background-color: var(--surface-color);
-    border: 1px solid var(--border-color);
+    background: var(--search-bg);
+    border: 1px solid var(--border);
     padding: 10px;
     width: 100%;              
     max-width: 500px;
@@ -150,8 +150,8 @@ color: #d7dff2;
     justify-content: center;
     align-items: center;
     margin-top: 30px;
-    background-color: var(--surface-color);
-    border: 1px solid var(--border-color);
+    background-color: var(--search-bg);
+    border: 1px solid var(--border);
     border-radius: 100px;
     width: 100%;            
 }
@@ -160,7 +160,7 @@ color: #d7dff2;
 padding: 10px 20px 10px 20px;
 background-color: transparent;
 border: none;
-color: var(--text-color);
+color: var(--text-secondary);
 transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
 border-radius: 10px;
 }
@@ -223,7 +223,7 @@ font-weight: 700;
 }
 
 #controls{
-    background-color: var(--card-color);
+    background: var(--search-bg);
     margin: 20px auto 0;
     width: 700px;
     max-width: 90%;
@@ -232,7 +232,7 @@ font-weight: 700;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    border: 1px solid var(--border-color);
+    border: 1px solid var(--border);
 }
 
 .status{
@@ -259,6 +259,7 @@ font-weight: 700;
   .status {
     width: auto; 
     justify-content: center;
+    
   }
 
   .status p,
@@ -360,19 +361,7 @@ border-radius: 20px;
 }
 
 @media (min-width: 768px) {
-    .side-bar{
-        display: inline-block;
-        position: fixed;
-        left: 0;
-        top: 0;
-        width: 220px;
-        height: 100vh;
-        background: linear-gradient(180deg, #142f67, #0b2454);
-    }
-    .side-bar-logo{
-    width: 100%;
-    max-width: 100px;
-    }
+
 
      .side-bar-para{
       color: #d7dff2;

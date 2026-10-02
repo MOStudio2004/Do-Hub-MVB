@@ -1,11 +1,15 @@
 import { stories } from "./Sories";
 import { posts } from "./Posts";
 import "./Home.css";
-import { useRef, useState } from "react";
+import { useRef } from "react";
 import doHubLogowhite from "../../assets/Do Hub White.png";
 import { Link } from "react-router";
+import { useContext } from "react";
+import { ThemeContext } from "../../context/ThemeContext";
 function Home() {
-  const [isDarkMode, setIsDarkMode] = useState(false);
+    const { isDarkMode, setIsDarkMode } = useContext(ThemeContext);
+
+
   const storiesRef = useRef(null);
   return (
     <>
@@ -20,18 +24,19 @@ function Home() {
         <Link to="/tasks" className="side-bar-link"> <i className="fa-solid fa-tasks"></i> Tasks</Link>
         <Link to="/profile" className="side-bar-link"><i className="fa-solid fa-user"></i> Profile</Link>
          <Link to="/settings" className="side-bar-link"><i className="fa-solid fa-gear"></i>Settings</Link>
-        <div className="theme-toggle">
-            <span>Dark Mode</span>
-            <button
-                type="button"
-                className={`toggle-btn ${isDarkMode ? "on" : ""}`}
-                onClick={() => setIsDarkMode(!isDarkMode)}
-                aria-label="Toggle dark mode"
-                aria-pressed={isDarkMode}
-            >
-                <span className="toggle-circle"></span>
-            </button>
-        </div>
+  <div className="theme-toggle">
+    <span>Dark Mode</span>
+
+    <button
+      type="button"
+      className={`toggle-btn ${isDarkMode ? "on" : ""}`}
+      onClick={() => setIsDarkMode(!isDarkMode)}
+      aria-label="Toggle dark mode"
+      aria-pressed={isDarkMode}
+    >
+      <span className="toggle-circle" />
+    </button>
+  </div>
        </aside>
       <header className="home-header">
         <h1 className="Home-title">DoHub</h1>

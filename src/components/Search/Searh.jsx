@@ -4,8 +4,10 @@ import {posts} from '../Home/Posts'
 import { useState } from 'react';
 import doHubLogowhite from "../../assets/Do Hub White.png";
 import { Link } from "react-router";
+import { useContext } from "react";
+import { ThemeContext } from "../../context/ThemeContext";
 function Search () {
-const [isDarkMode, setIsDarkMode] = useState(false);
+const { isDarkMode, setIsDarkMode } = useContext(ThemeContext);
 const [value , setValue] = useState("");
 const [activeFilter, setActiveFilter] = useState("All");
 const searchResult = value.trim() === ""
@@ -30,18 +32,19 @@ const hasResults = (showPeople && searchResult.length > 0) || (showPosts && post
         <Link to="/tasks" className="side-bar-link"> <i className="fa-solid fa-tasks"></i> Tasks</Link>
         <Link to="/profile" className="side-bar-link"><i className="fa-solid fa-user"></i> Profile</Link>
          <Link to="/settings" className="side-bar-link"><i className="fa-solid fa-gear"></i>Settings</Link>
-        <div className="theme-toggle">
-            <span>Dark Mode</span>
-            <button
-                type="button"
-                className={`toggle-btn ${isDarkMode ? "on" : ""}`}
-                onClick={() => setIsDarkMode(!isDarkMode)}
-                aria-label="Toggle dark mode"
-                aria-pressed={isDarkMode}
-            >
-                <span className="toggle-circle"></span>
-            </button>
-        </div>
+  <div className="theme-toggle">
+    <span>Dark Mode</span>
+
+    <button
+      type="button"
+      className={`toggle-btn ${isDarkMode ? "on" : ""}`}
+      onClick={() => setIsDarkMode(!isDarkMode)}
+      aria-label="Toggle dark mode"
+      aria-pressed={isDarkMode}
+    >
+      <span className="toggle-circle" />
+    </button>
+  </div>
        </div>
        <header className='search-container'>
             <div className="search-field">
