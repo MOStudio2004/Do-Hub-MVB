@@ -14,7 +14,7 @@ function Home() {
         <img className="side-bar-logo" src={doHubLogowhite}alt="logo" />
         <Link to="/" className="side-bar-link active" ><i className="fa-solid fa-home"></i>Home</Link>
         <Link to="/search" className="side-bar-link"><i className="fa-solid fa-search"></i> Search</Link>
-        <Link className="side-bar-link"><i className="fa-solid fa-video"></i> Reels</Link>
+        <Link to="reels" className="side-bar-link"><i className="fa-solid fa-video"></i> Reels</Link>
         <Link to="/chats" className="side-bar-link" ><i className="fa-solid fa-message"></i> Chat</Link>
         <Link to="/notifications" className="side-bar-link "><i className="fa-solid fa-bell" /> Notifications</Link>
         <Link to="/tasks" className="side-bar-link"> <i className="fa-solid fa-tasks"></i> Tasks</Link>
@@ -111,6 +111,7 @@ function Home() {
                 className="comment-btn"
                 aria-label="Comment"
               >
+                
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z" />
                 </svg>
@@ -127,7 +128,7 @@ function Home() {
           <Link to="/search" className="nav-link-mobile" aria-label="Search">
             <i className="fa-solid fa-search"></i>
           </Link>
-          <Link to="/" className="nav-link-mobile" aria-label="Reels">
+          <Link to="/reels" className="nav-link-mobile" aria-label="Reels">
             <i className="fa-solid fa-video"></i>
           </Link>
           <Link to="/settings"  className="nav-link-mobile" aria-label="Settings">

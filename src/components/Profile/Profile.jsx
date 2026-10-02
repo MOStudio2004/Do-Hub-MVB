@@ -24,7 +24,7 @@ posts.filter(post => post.name.includes("Mohamed Mokhtar"))
         <img className="side-bar-logo" src={doHubLogowhite}alt="logo" />
         <Link to="/" className="side-bar-link" ><i className="fa-solid fa-home"></i>Home</Link>
         <Link to="/search" className="side-bar-link"><i className="fa-solid fa-search"></i> Search</Link>
-        <Link className="side-bar-link"><i className="fa-solid fa-video"></i> Reels</Link>
+        <Link to="/reels" className="side-bar-link"><i className="fa-solid fa-video"></i> Reels</Link>
         <Link to="/chats" className="side-bar-link" ><i className="fa-solid fa-message"></i> Chat</Link>
         <Link to="/notifications" className="side-bar-link "><i className="fa-solid fa-bell" /> Notifications</Link>
         <Link to="/tasks" className="side-bar-link"> <i className="fa-solid fa-tasks"></i> Tasks</Link>
@@ -118,7 +118,7 @@ posts.filter(post => post.name.includes("Mohamed Mokhtar"))
           <Link to="/search" className="nav-link-mobile" aria-label="Search">
             <i className="fa-solid fa-search"></i>
           </Link>
-          <Link to="/" className="nav-link-mobile" aria-label="Reels">
+          <Link to="/reels" className="nav-link-mobile" aria-label="Reels">
             <i className="fa-solid fa-video"></i>
           </Link>
           <Link to="/settings"  className="nav-link-mobile" aria-label="Settings">

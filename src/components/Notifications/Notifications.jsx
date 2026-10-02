@@ -18,7 +18,7 @@ function Notifications() {
               <img className="side-bar-logo" src={doHubLogowhite} alt="DoHub logo" />
               <Link to="/" className="side-bar-link"><i className="fa-solid fa-home" />Home</Link>
               <Link to="/search" className="side-bar-link"><i className="fa-solid fa-search" />Search</Link>
-              <Link to="/Reels" className="side-bar-link"><i className="fa-solid fa-video"></i>Reels</Link>
+              <Link to="/reels" className="side-bar-link"><i className="fa-solid fa-video"></i>Reels</Link>
               <Link to="/chats" className="side-bar-link"><i className="fa-solid fa-message" />Chat</Link>
               <Link to="/notifications" className="side-bar-link active"><i className="fa-solid fa-bell" />Notifications</Link>
               <Link to="/tasks" className="side-bar-link"><i className="fa-solid fa-tasks" />Tasks</Link>
@@ -58,7 +58,7 @@ function Notifications() {
         <nav className="nav-bar notifications-mobile-nav" aria-label="Main navigation">
         <Link to="/" className="nav-link-mobile" aria-label="Home"><i className="fa-solid fa-home" /></Link>
         <Link to="/search" className="nav-link-mobile" aria-label="Search"><i className="fa-solid fa-search" /></Link>
-        <Link to="/Reels" className="nav-link-mobile" aria-label="Reels"><i className="fa-solid fa-video" /></Link>
+        <Link to="/reels" className="nav-link-mobile" aria-label="Reels"><i className="fa-solid fa-video" /></Link>
         <Link to="/settings" className="nav-link-mobile " aria-label="Settings"><i className="fa-solid fa-gear" /></Link>
         <Link to="/tasks" className="nav-link-mobile" aria-label="Tasks" > <i className="fa-solid fa-tasks"></i></Link>
         <Link to="/profile" className="nav-link-mobile" aria-label="Profile"><i className="fa-solid fa-user" /></Link>

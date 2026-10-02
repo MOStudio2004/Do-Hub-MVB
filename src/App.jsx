@@ -8,6 +8,7 @@ import Profile from './components/Profile/Profile'
 import Chats from './components/Chats/Chats'
 import Notifications from './components/Notifications/Notifications'
 import Settings from './components/Settings/Settings'
+import Reels from './components/Reels/Reels'
 function App() {
 return(
   <Routes>
@@ -18,6 +19,7 @@ return(
     <Route path="/chats" element={<Chats />} />
     <Route path="/notifications" element={<Notifications />} />
     <Route path="/settings" element={<Settings />} />
+    <Route path="/reels" element={<Reels />} />
   </Routes>
 )
 }

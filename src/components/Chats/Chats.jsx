@@ -18,7 +18,7 @@ function Chats() {
         <img className="side-bar-logo" src={doHubLogowhite} alt="Do Hub" />
         <Link to="/" className="side-bar-link"><i className="fa-solid fa-home"/>Home</Link>
         <Link to="/search" className="side-bar-link"><i className="fa-solid fa-search" />Search</Link>
-        <Link to="/" className="side-bar-link"><i className="fa-solid fa-video"/>Reels</Link>
+        <Link to="/reels" className="side-bar-link"><i className="fa-solid fa-video"/>Reels</Link>
         <Link to="/chats" className="side-bar-link active"><i className="fa-solid fa-message"/>Chat</Link>
         <Link to="/notifications" className="side-bar-link "><i className="fa-solid fa-bell"/> Notifications</Link>
         <Link to="/tasks" className="side-bar-link"><i className="fa-solid fa-tasks"/>Tasks</Link>
@@ -81,7 +81,7 @@ function Chats() {
           <Link to="/search" className="nav-link-mobile" aria-label="Search">
             <i className="fa-solid fa-search"></i>
           </Link>
-          <Link to="/" className="nav-link-mobile" aria-label="Reels">
+          <Link to="/reels" className="nav-link-mobile" aria-label="Reels">
             <i className="fa-solid fa-video"></i>
           </Link>
           <Link to="/settings" className="nav-link-mobile" aria-label="Settings">
